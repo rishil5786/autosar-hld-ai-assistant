@@ -14,6 +14,15 @@ An enterprise-grade, evidence-grounded AI architecture assistant for **AUTOSAR H
 
 ---
 
+## 🏆 Key Results & Resume Highlights
+
+- **18-Endpoint FastAPI + Streamlit Engineering Platform**: Built a full-stack architecture assistant with **JWT + PBKDF2 RBAC**, **14 SQLAlchemy ORM models (12 SQLite tables)**, and an **8-view Streamlit dashboard** (`run.py`).
+- **Multi-Modal Ingestion & Semantic RAG**: Parses AUTOSAR HLD PDFs (`PyMuPDF`, `pdfplumber`, Tesseract OCR), embeds with **`BAAI/bge-small-en-v1.5`** (384-dim) in **FAISS**, and routes queries across **OpenAI (`gpt-4o`), Anthropic (`claude-3-5-sonnet`), Groq (`llama-3.3-70b-versatile`), local Ollama (`mistral`)**, or a deterministic **`OfflineRuleSynthesizer`**.
+- **7-Rule Automated Compliance Auditor**: Detects unconnected/missing ports, missing interfaces, AUTOSAR layer boundary violations, orphaned SWCs, cyclic dependencies, naming violations, and incomplete metadata, computing a **0–100 Architecture Health Score**.
+- **AUTOSAR 4.x ARXML Export & CI/CD**: Exports standards-compliant **ARXML** and **Mermaid.js** diagrams; verified by **10 Pytest unit/integration tests** in **GitHub Actions CI** across **Python 3.10, 3.11, and 3.12**.
+
+---
+
 ## 📑 Table of Contents
 
 - [Key Functional Capabilities](#-key-functional-capabilities)
